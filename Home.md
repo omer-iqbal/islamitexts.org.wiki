@@ -13,4 +13,4 @@ Welcome to the islamitexts.org wiki!
 
 | Function                   | Format                                            | Example                                                              |
 | -------------------------- | ------------------------------------------------- | -------------------------------------------------------------------- |
-| Reference to a Quran verse | \[translation\]\(quran:\{surahNo\}:\{verseNo\}\)  | \[In God's name, Most Compassionate, Ever Merciful.\]\(quran:2:1\)   |
+| Reference to a Quran verse | \[translation\]\(quran:{surahNo}:{verseNo}\)      | \[In God's name, Most Compassionate, Ever Merciful.\]\(quran:2:1\)   |
