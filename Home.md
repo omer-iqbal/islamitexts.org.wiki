@@ -11,6 +11,6 @@ Welcome to the islamitexts.org wiki!
 
 ## MD Shortcuts
 
-| Function                   | Format                                        | Example                                                              |
-| -------------------------- | --------------------------------------------- | -------------------------------------------------------------------- |
-| Reference to a Quran verse | [translation](quran:{surahNo}:{verseNo})      | \[In God's name, Most Compassionate, Ever Merciful.\]\(quran:2:1\)   |
+| Function                   | Format                                            | Example                                                              |
+| -------------------------- | ------------------------------------------------- | -------------------------------------------------------------------- |
+| Reference to a Quran verse | \[translation\]\(quran:\{surahNo\}:\{verseNo\}\)  | \[In God's name, Most Compassionate, Ever Merciful.\]\(quran:2:1\)   |
