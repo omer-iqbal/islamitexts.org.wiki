@@ -14,3 +14,4 @@ Welcome to the islamitexts.org wiki!
 | Function                   | Format                                            | Example                                                              |
 | -------------------------- | ------------------------------------------------- | -------------------------------------------------------------------- |
 | Reference to a Quran verse | \[translation\]\(quran:{surah-no}:{verse-no}\)    | \[In God's name, Most Compassionate, Ever Merciful.\]\(quran:2:1\)   |
+| Reference to a commentary note of the same author | \[translation\]\(quran:{surah-no}:{verse-no}\)    | \[In God's name, Most Compassionate, Ever Merciful.\]\(quran:2:1\)   |
