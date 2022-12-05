@@ -24,4 +24,4 @@ Welcome to the islamitexts.org wiki!
 | -------------------------- | ------------------------------------------------- | -------------------------------------------------------------------- |
 | Index a verse              | {text}(quran:{surah-no}:{verse-no})               | {this verse explains...}(quran:2:2)                                  |
 | Index a verse range        | {text}{quran:{surah-no}:{verse-start}-{verse-end} | {verses 2 to 32 explain}(quran:2:2-32)                               |
-| Index a term               | {{text|term}}                                     | {{Ka'bah|kabah}}                                                     |
+| Index a term               | {{text\|term}}                                    | {{Ka'bah\|kabah}}                                                    |
