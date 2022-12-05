@@ -18,9 +18,7 @@ Welcome to the islamitexts.org wiki!
 | Reference to a Quran verse | \[translation](quran:{surah-no}:{verse-no})       | \[In God's name, Most Compassionate, Ever Merciful.](quran:2:1)      |
 | Reference to a commentary note of the same author | \[text](note:{surah-no}:{verse-no}:{note-no}) | \[See note 66.](note:33:26:120)                   |
 
-# Indexing
-
-
+### Indexing
 
 | Function                   | Format                                            | Example                                                              |
 | -------------------------- | ------------------------------------------------- | -------------------------------------------------------------------- |
