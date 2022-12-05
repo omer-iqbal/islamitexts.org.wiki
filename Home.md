@@ -13,7 +13,7 @@ Welcome to the islamitexts.org wiki!
 
 | Function                   | Format                                            | Example                                                              |
 | -------------------------- | ------------------------------------------------- | -------------------------------------------------------------------- |
-| Reference to a Quran verse | \[\[quran:{surah-no}:{verse-no}]]                 | \[[quran:2:1)                    |
+| Reference to a Quran verse | \[\[quran:{surah-no}:{verse-no}\]\]                 | \[[quran:2:1)                    |
 | Reference to a Quran verse | \[\[quran:{surah-no}:{verse-no}]]                 | \[[quran:2:1|In God's name, Most Compassionate, Ever Merciful.]]      |
 | Reference to a commentary note of the same author | \[\[text]](note:{surah-no}:{verse-no}:{note-no}) | \[See note 66.](note:33:26:120)                   |
 
