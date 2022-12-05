@@ -11,9 +11,19 @@ Welcome to the islamitexts.org wiki!
 
 ## MD Shortcuts
 
+### Cross-references
+
 | Function                   | Format                                            | Example                                                              |
 | -------------------------- | ------------------------------------------------- | -------------------------------------------------------------------- |
 | Reference to a Quran verse | \[translation](quran:{surah-no}:{verse-no})       | \[In God's name, Most Compassionate, Ever Merciful.](quran:2:1)      |
 | Reference to a commentary note of the same author | \[text](note:{surah-no}:{verse-no}:{note-no}) | \[See note 66.](note:33:26:120)                   |
+
+# Indexing
+
+
+
+| Function                   | Format                                            | Example                                                              |
+| -------------------------- | ------------------------------------------------- | -------------------------------------------------------------------- |
 | Index a verse              | {text}(quran:{surah-no}:{verse-no})               | {this verse explains...}(quran:2:2)                                  |
 | Index a verse range        | {text}{quran:{surah-no}:{verse-start}-{verse-end} | {verses 2 to 32 explain}(quran:2:2-32)                               |
+| Index a term               | {{text|term}}                                     | {{Ka'bah|kabah}}                                                     |
