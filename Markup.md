@@ -41,9 +41,13 @@ See note \[24 of v. 7](quran note 1:7.24).
 Entities
 * Quran
   * Surah
+    * Name
+    * Name translation
     * Place of revelation
     * No. of verses
-  * Verse
+    * Analyses
+  * Arabic verse
+  * Verse translation
     * Verse commentary note
   * Group of verses
     * Text before verses
@@ -55,3 +59,4 @@ Entities
 * Book
   * Chapter
     * Page no
+* Keywords
