@@ -9,7 +9,7 @@ Links can be made to the Quran verse simply by adding the text `Quran {surah-no}
 
 A Quran verse can be directly embedded in the text by enclosing the reference in `{{` and `}}`. A translation is presented in the language in which the article is written. Typing `{{quran 1:1}}` will yield the following output:
 
-بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ<br/>
+<div style="font-size: 1.6em; font-family: 'Amiri',serif; direction: rtl; text-align: start; line-height: 1.8em;">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><br/>
 In the name of Allah, Most Gracious, Most Merciful. (The Quran 1:1)
 
 The translation selection varies based on the user's preferences. The translation is not shown if the language is Arabic. In that case, it will be rendered like the following:
