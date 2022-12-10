@@ -18,7 +18,7 @@ The translation selection varies based on the user's preferences. The translatio
 
 Reference to a Quran commentary note of the same author can be made by using `quran note {surah-no}:{verse-no}.{note-no}` syntax. For example:
 
-`See note \[24 of v. 7](quran note 1:7.24).`
+See note \[24 of v. 7](quran note 1:7.24).
 
 ### Indexing
 
