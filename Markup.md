@@ -8,6 +8,8 @@ Links can be made to the Quran verse simply by adding the text `Quran {surah-no}
 | -------------------------- | ------------------------------------------------- | -------------------------------------------------------------------- |
 | Reference to a Quran verse | This is mentioned in \[24th verse of Al-Baqarah](quran 2:24) | This is mentioned in [24th verse of Al-Baqarah](https://www.islamitexts.org/quran/2/24)          |
 | Reference to a Quran verse | This is mentioned in \<quran 2:24>                | This is mentioned in [Quran 2:24](https://www.islamitexts.org/quran/2/24)                                            |
+|                            |                                                   |  or, depending on user's preference:                                            |
+|                            |                                                   | This is mentioned in [Al-Baqarah:24](https://www.islamitexts.org/quran/2/24)                                            |
 | Reference to a commentary note of the same author | \[text](note:{surah-no}:{verse-no}:{note-no}) | \[See note 66.](note:33:21:66)                    |
 | Embed a Quran verse | {quran:{surah-no}:{verse-no}}                            | {quran:2:1}                                                          |
 | Embed a Quran verse | [translation]{quran:{surah-no}:{verse-no}}               | [Alif Laam Mim]{quran:2:1}                                           |
