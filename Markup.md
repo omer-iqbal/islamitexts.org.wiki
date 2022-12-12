@@ -25,6 +25,10 @@ Reference to a Quran commentary note of the same author can be made by using `qu
 See note \[24 of v. 7](quran-note 1:7.24).
 This is mentioned \[in note b](quran-note 2:44.b).
 
+### Arabic Romanization
+
+//bisomi {ll~ahi {lr~aHoma`ni {lr~aHiymi//bismillah alrahman alrahim//
+
 ### Indexing
 
 | Function                   | Format                                            | Example                                                              |
