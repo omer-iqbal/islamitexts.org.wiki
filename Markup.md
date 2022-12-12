@@ -37,26 +37,3 @@ See note \[24 of v. 7](quran note 1:7.24).
 | Index a verse range        | \<verses-explanation surah="{surah-no}" verse-start="{verse-no}" verse-end="{verse-no}">text\</verses-explanation >               | {These verses explain...}(quran:2:2-5)                                  |                           |
 | Index a term               | {{text\|term}}                                    | {{Ka'bah\|kabah}}                                                    |
 
-
-Entities
-* Quran
-  * Surah
-    * Name
-    * Name translation
-    * Place of revelation
-    * No. of verses
-    * Analyses
-  * Arabic verse
-  * Verse translation
-    * Verse commentary note
-  * Group of verses
-    * Text before verses
-    * Text after verses
-* Narrative
-  * Chain of transmission
-    * Person
-  * Text of narrative
-* Book
-  * Chapter
-    * Page no
-* Concepts
