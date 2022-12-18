@@ -12,6 +12,7 @@ Entities
     * Verse commentary note
   * Group of verses
     * Text before verses
+    * Link to verses translations
     * Text after verses
 * Narrative
   * Chain of transmission
@@ -20,4 +21,6 @@ Entities
 * Book
   * Chapter
     * Page no
-* Concepts
+* Technical term
+* Poetry
+* Quote from another source
