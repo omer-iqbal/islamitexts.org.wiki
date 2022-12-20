@@ -1,3 +1,4 @@
+<pre>
 title
 author
 verification
@@ -13,3 +14,4 @@ verse-translation
 <surah-revelation-place></surah-revelation-place>
 
 <page no=""></page>
+</pre>
