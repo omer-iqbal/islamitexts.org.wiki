@@ -27,20 +27,7 @@ This is mentioned \[in note b](quran-note 2:44.b).
 
 ### Arabic Romanization
 
-//bisomi {ll~ahi {lr~aHoma`ni {lr~aHiymi//bismillah alrahman alrahim//
-
-### Indexing
-
-| Function                   | Format                                            | Example                                                              |
-| -------------------------- | ------------------------------------------------- | -------------------------------------------------------------------- |
-| Index a verse              | {text}(quran:{surah-no}:{verse-no})               | {this verse explains...}(quran:2:2)                                  |
-| Index a verse range        | {text}{quran:{surah-no}:{verse-start}-{verse-end} | {verses 2 to 32 explain}(quran:2:2-32)                               |
-| Index a term               | {{text\|term}}                                    | {{Ka'bah\|kabah}}                                                    |
+//bisomi {ll\~ahi {lr\~aHoma`ni {lr\~aHiymi//bismillah alrahman alrahim//
 
 
-| Function                   | Format                                            | Example                                                              |
-| -------------------------- | ------------------------------------------------- | -------------------------------------------------------------------- |
-| Index a verse              | \<verse-explanation surah="{surah-no}" verse="{verse-no}">text\</verse-explanation>               | {this verse explains...}(quran:2:2)                                  |
-| Index a verse range        | \<verses-explanation surah="{surah-no}" verse-start="{verse-no}" verse-end="{verse-no}">text\</verses-explanation >               | {These verses explain...}(quran:2:2-5)                                  |                           |
-| Index a term               | {{text\|term}}                                    | {{Ka'bah\|kabah}}                                                    |
 
