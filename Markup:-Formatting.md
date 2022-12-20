@@ -6,8 +6,8 @@ Links can be made to the Quran surah using the text `Quran {surah-no}` and to a 
 | -------------------------- | ------------------------------------------------- | -------------------------------------------------------------------- |
 | Reference to a Quran surah | This is mentioned in \[the following surah](quran 2). | This is mentioned in [the following surah](https://www.islamitexts.org/quran/2/1).           |
 | Reference to a Quran verse | This is mentioned in the \[24th verse of Al-Baqarah](quran 2:24). | This is mentioned in the [24th verse of Al-Baqarah](https://www.islamitexts.org/quran/2/24).          |
-| Reference to a Quran surah | This is mentioned in \<quran 2>.                | This is mentioned in [Al-Baqarah](https://www.islamitexts.org/quran/2/1).<br/> or, depending on user's preference:<br/> This is mentioned in [surah called Cow](https://www.islamitexts.org/quran/2/1).                     |
-| Reference to a Quran verse | This is mentioned in \<quran 2:24>.                | This is mentioned in [the Quran 2:24](https://www.islamitexts.org/quran/2/24).<br/> or, depending on user's preference:<br/> This is mentioned in [Al-Baqarah:24](https://www.islamitexts.org/quran/2/24).                     |
+| Reference to a Quran surah | This is mentioned in {{quran 2}}.                | This is mentioned in [Al-Baqarah](https://www.islamitexts.org/quran/2/1).<br/> or, depending on user's preference:<br/> This is mentioned in [surah called Cow](https://www.islamitexts.org/quran/2/1).                     |
+| Reference to a Quran verse | This is mentioned in {{quran 2:24}}.                | This is mentioned in [the Quran 2:24](https://www.islamitexts.org/quran/2/24).<br/> or, depending on user's preference:<br/> This is mentioned in [Al-Baqarah:24](https://www.islamitexts.org/quran/2/24).                     |
 
 ### Embedding a Quran verse
 
